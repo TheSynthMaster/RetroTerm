@@ -1,8 +1,13 @@
-# RetroTerm (v3.3.0)
+# RetroTerm (v3.4.0)
 
 <div align="center">
   <img src="assets/Presentation_image.png" alt="RetroTerm Presentation" width="800">
 </div>
+
+## Latest Changes (v3.4.0)
+
+- **2,000-Line Terminal Scrollback Buffer**: Circular UTF-8 scrollback buffer (`libvterm` `sb_pushline` / `sb_popline` / `sb_clear`) preserving cell attributes and 256/TrueColor colors across **macOS**, **Windows**, and **Linux** (automatically isolated from `alt_screen` programs such as `vim`/`less`/`htop` and disabled in native `PLATO` mode).
+- **Interactive Themed Scrollbar**: Always visible in **Modern** mode (with dedicated right gutter) and subtly revealed on right-edge hover across all **Optical** and **WarGames** engines, styled with the active display/phosphor theme; supports proportional track clicks, thumb dragging, mouse wheel / precision trackpad scrolling, `Shift+PageUp`/`PageDown`/`Home`/`End`, viewport-aware `Copy All` / text selection, and `Edit → Clear Scrollback`.
 
 ## Latest Changes (v3.1.0)
 
