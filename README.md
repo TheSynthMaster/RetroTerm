@@ -1,8 +1,15 @@
-# RetroTerm (v3.4.0)
+# RetroTerm (v3.5.0)
 
 <div align="center">
   <img src="assets/Presentation_image.png" alt="RetroTerm Presentation" width="800">
 </div>
+
+## Latest Changes (v3.5.0)
+
+- **CRT Matrix Screensaver**: Dedicated CRT sub-renderer for the Matrix screensaver that follows active CRT display themes (`Real CRT` with or without phosphor override, `WarGames`, `Commodore 64`, `DEC PDP-1`) with discrete phosphor dots, soft scanlines, dual-scale glow/bloom, and a `View → Matrix Screensaver → Renderer` selector (`Follow Theme` / `Always Standard` / `Always CRT`) persisted in `settings.ini`.
+- **PLATO Fine Grid Touch (FGT) Fix**: Fixed vertical Y-coordinate viewport scaling on Windows (`rt_win_plato_session.c`) and aligned MicroTutor local-boot touch support on Linux.
+- **Exact `1x / 2x / 3x` Window Size Multipliers**: Fixed `View → Window Size` menu sync and exact window snapping (including PLATO `1024×1024` at `2x`) on macOS and Windows, removed the oversized `4x` preset across all platforms, and unified Aspect Fit behavior on manual resize.
+- **About Dialog ("Read This")**: Added a `Read This` button with the author's user note across macOS, Windows, and Linux.
 
 ## Latest Changes (v3.4.0)
 
