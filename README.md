@@ -1,8 +1,12 @@
-# RetroTerm (v3.6.0)
+# RetroTerm (v3.7.0)
 
 <div align="center">
   <img src="assets/Presentation_image.png" alt="RetroTerm Presentation" width="800">
 </div>
+
+## Latest Changes (v3.7.0)
+
+- **GitHub Check for Updates System**: Automatic non-blocking startup check and manual `Check for Updates...` menu action (`Help` menu on all platforms and app menu on macOS) querying GitHub releases (`TheSynthMaster/RetroTerm`) across **macOS**, **Windows**, and **Linux**. When a newer version is available, a themed update window displays the new version number, download link, and scrollable release notes with **Open Page**, **Remind Me Next Time**, and **Skip This Version** buttons (user choice persisted in `settings.ini`).
 
 ## Latest Changes (v3.6.0)
 
