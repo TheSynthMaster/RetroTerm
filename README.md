@@ -1,8 +1,16 @@
-# RetroTerm (v3.5.0)
+# RetroTerm (v3.6.0)
 
 <div align="center">
   <img src="assets/Presentation_image.png" alt="RetroTerm Presentation" width="800">
 </div>
+
+## Latest Changes (v3.6.0)
+
+- **Calibrated PLATO Real Plasma Color**: Refined the optical neon-orange phosphor color response (`plato_optical.c`) for improved fidelity to classic PLATO gas-plasma displays.
+- **Improved WarGames Copy/Paste & Selection**: Refined character cell hit-testing, edge snapping, and selection highlight box height/alignment in the WarGames CRT engine so characters are selected cleanly without top-edge clipping.
+- **Scrollback-Aware Copy/Paste (Beyond Current Screen)**: Continuous drag text selection across the 2,000-line scrollback buffer with automatic upward/downward scrolling and wheel-scroll support during selection across macOS, Windows, and Linux.
+- **Dual Simultaneous SFTP Mounts**: Mount two independent remote SFTP paths at the same time — two drive letters on Windows (WinFsp), or two local mount points on macOS (WebDAV) and Linux (WebDAV + GVFS) — with out-of-`$HOME` default mount paths (`/tmp/RetroTermMounts/Mount1`, `/tmp/RetroTermMounts/Mount2`) and automatic recursive local-mount loop prevention.
+- **Active SFTP Mount & Session Exit Guards**: Added confirmation warnings across macOS, Windows, and Linux when closing/quitting RetroTerm with active SFTP mounts or starting a new connection in a window with an active SFTP browser/mount.
 
 ## Latest Changes (v3.5.0)
 
