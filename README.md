@@ -1,8 +1,16 @@
-# RetroTerm (v3.7.0)
+# RetroTerm (v3.8.0)
 
 <div align="center">
   <img src="assets/Presentation_image.png" alt="RetroTerm Presentation" width="800">
 </div>
+
+## Latest Changes (v3.8.0)
+
+- **Matrix Screensaver CPU & GPU Optimization**:
+  - Precomputed glyph (`core` + `halo`) lookup tables and cached static backgrounds/vignettes for the Standard Matrix renderer, eliminating repeated per-pixel bilinear sampling.
+  - Replaced multi-tap Gaussian convolutions in the CRT Matrix renderer with an `O(1)` 2-pass sliding-window box blur, half-resolution glow combining, precomputed bilinear indices, and fast background-pixel skipping (~60% lower per-frame cost).
+  - Added 30 FPS frame pacing (`rt_screensaver_render_paced`), software render resolution capping (`≤ 1280×800` with GPU linear upscaling in Modern/HiDPI mode), GPU texture upload skipping on unchanged frames, and minimized-window render skipping on Windows.
+- **System Proxy Support for Check for Updates**: Enabled Windows system/PAC/WPAD proxy detection (`WINHTTP_ACCESS_TYPE_AUTOMATIC_PROXY` with IE/PAC fallback and NTLM/Negotiate auto-logon) in the GitHub update checker (`rt_update.c`).
 
 ## Latest Changes (v3.7.0)
 
