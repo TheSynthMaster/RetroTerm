@@ -1,8 +1,12 @@
-# RetroTerm (v3.8.0)
+# RetroTerm (v3.8.1)
 
 <div align="center">
   <img src="assets/Presentation_image.png" alt="RetroTerm Presentation" width="800">
 </div>
+
+## Latest Changes (v3.8.1)
+
+- **Windows SFTP Drive File Overwrite Fix**: Fixed copying files onto existing files on mounted WinFsp SFTP drives (`rt_sftp_vfs.c`, `rt_win_sftp_drive.c`). `rt_sftp_vfs_open` now immediately returns `RT_VFS_ERR_EXISTS` (`STATUS_OBJECT_NAME_COLLISION`) for existing regular files opened with `CREAT | EXCL` so Windows Explorer displays the standard **Replace or Skip Files** prompt instead of a file system error; `fs_overwrite` and `fs_set_file_size` fall back to `O_TRUNC` reopen when `fsetstat` truncation is unsupported, `fs_open` no longer silently downgrades write requests to read-only, and `fs_set_delete` is implemented for `SupportsPosixUnlinkRename`.
 
 ## Latest Changes (v3.8.0)
 
