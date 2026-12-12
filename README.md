@@ -1,8 +1,14 @@
-# RetroTerm (v3.8.1)
+# RetroTerm (v4.0.0)
 
 <div align="center">
   <img src="assets/Presentation_image.png" alt="RetroTerm Presentation" width="800">
 </div>
+
+## Latest Changes (v4.0.0)
+
+- **Connection → Reconnect Menu Action**: Added a `Reconnect` item right before `Disconnect` in the `Connection` menu across **macOS**, **Windows**, and **Linux** to quickly reconnect or restart the active/previous session (with active SFTP session/mount guards and credential handling).
+- **High-Throughput SFTP Drive Transfers**: Added a 1 MB sliding read-ahead cache (`512 KB` retained tail with read-forward to avoid `libssh2_sftp_seek64` pipeline flushes on out-of-order Windows `CopyFile2` reads), 512 KB sequential write-behind coalescing, 2 MB TCP socket buffers (`SO_RCVBUF`/`SO_SNDBUF`), and hardware AES-GCM cipher preference in `rt_sftp_vfs.c` for steady full-speed large-file transfers on mounted SFTP drives.
+- **Default Profile at Startup Restored**: When a configured profile has **Default profile at startup** enabled (`is_default`), RetroTerm now skips the WarGames startup intro and connects directly to that profile on launch across **macOS**, **Windows**, and **Linux**.
 
 ## Latest Changes (v3.8.1)
 
