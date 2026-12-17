@@ -1,8 +1,12 @@
-# RetroTerm (v4.0.0)
+# RetroTerm (v4.1.0)
 
 <div align="center">
   <img src="assets/Presentation_image.png" alt="RetroTerm Presentation" width="800">
 </div>
+
+## Latest Changes (v4.1.0)
+
+- **Per-Connection SFTP Mount Point History**: SFTP drive/mount preferences (Mount 1 & Mount 2 drive letters on Windows, mount folder paths on macOS/Linux, remote root paths, and read-only flags) are now stored **per connection** (`user@host:port`, up to 64 servers in MRU order in `sftp_mounts.ini`) instead of globally, across **Windows**, **macOS**, and **Linux** (for both saved profiles and Quick Connect sessions).
 
 ## Latest Changes (v4.0.0)
 
